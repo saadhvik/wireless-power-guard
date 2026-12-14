@@ -1,0 +1,516 @@
+{
+  "faults": [
+    "normal",
+    "foreign_object",
+    "detuning",
+    "cooling_fault",
+    "meter_fault"
+  ],
+  "test": {
+    "pooled": {
+      "gru": {
+        "sessions_without_object": 4561,
+        "false_alarms": 67,
+        "hazardous": 940,
+        "caught_in_time": 814,
+        "harmless": 499,
+        "harmless_caught": 377,
+        "caught_in_time_rate": 0.8659574468085106,
+        "caught_in_time_95ci": [
+          0.8426811340758535,
+          0.8862547382145817
+        ],
+        "false_alarm_rate": 0.014689761017320764,
+        "false_alarm_95ci": [
+          0.011584270520009033,
+          0.018612089415021352
+        ]
+      },
+      "efficiency": {
+        "sessions_without_object": 4561,
+        "false_alarms": 32,
+        "hazardous": 940,
+        "caught_in_time": 56,
+        "harmless": 499,
+        "harmless_caught": 7,
+        "caught_in_time_rate": 0.059574468085106386,
+        "caught_in_time_95ci": [
+          0.046160288897799724,
+          0.07657386479917655
+        ],
+        "false_alarm_rate": 0.007016005262003947,
+        "false_alarm_95ci": [
+          0.004974237054205162,
+          0.009887527261998057
+        ]
+      },
+      "power balance (meter)": {
+        "sessions_without_object": 4561,
+        "false_alarms": 76,
+        "hazardous": 940,
+        "caught_in_time": 271,
+        "harmless": 499,
+        "harmless_caught": 37,
+        "caught_in_time_rate": 0.28829787234042553,
+        "caught_in_time_95ci": [
+          0.26024812295260136,
+          0.3180709509258969
+        ],
+        "false_alarm_rate": 0.016663012497259374,
+        "false_alarm_95ci": [
+          0.01333416436323594,
+          0.020805377302350006
+        ]
+      },
+      "power balance (current)": {
+        "sessions_without_object": 4561,
+        "false_alarms": 52,
+        "hazardous": 940,
+        "caught_in_time": 540,
+        "harmless": 499,
+        "harmless_caught": 223,
+        "caught_in_time_rate": 0.574468085106383,
+        "caught_in_time_95ci": [
+          0.5426203463351494,
+          0.6057096276774392
+        ],
+        "false_alarm_rate": 0.011401008550756413,
+        "false_alarm_95ci": [
+          0.008705050504440823,
+          0.014919339879663634
+        ]
+      }
+    },
+    "per_charger": {
+      "pad-15w": {
+        "gru": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 28.0,
+          "hazardous": 258.0,
+          "caught_in_time": 256.0,
+          "harmless": 221.0,
+          "harmless_caught": 221.0,
+          "median_delay_s": 2.0,
+          "false_alarm_rate": 0.018408941485864562,
+          "caught_in_time_rate": 0.9922480620155039
+        },
+        "efficiency": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 18.0,
+          "hazardous": 258.0,
+          "caught_in_time": 56.0,
+          "harmless": 221.0,
+          "harmless_caught": 5.0,
+          "median_delay_s": 171.5,
+          "false_alarm_rate": 0.011834319526627219,
+          "caught_in_time_rate": 0.21705426356589147
+        },
+        "power balance (meter)": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 25.0,
+          "hazardous": 258.0,
+          "caught_in_time": 250.0,
+          "harmless": 221.0,
+          "harmless_caught": 37.0,
+          "median_delay_s": 2.5,
+          "false_alarm_rate": 0.01643655489809336,
+          "caught_in_time_rate": 0.9689922480620154
+        },
+        "power balance (current)": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 19.0,
+          "hazardous": 258.0,
+          "caught_in_time": 257.0,
+          "harmless": 221.0,
+          "harmless_caught": 216.0,
+          "median_delay_s": 0.0,
+          "false_alarm_rate": 0.012491781722550954,
+          "caught_in_time_rate": 0.9961240310077519
+        }
+      },
+      "appliance-2kw": {
+        "gru": {
+          "sessions_without_object": 1530.0,
+          "false_alarms": 19.0,
+          "hazardous": 335.0,
+          "caught_in_time": 318.0,
+          "harmless": 135.0,
+          "harmless_caught": 116.0,
+          "median_delay_s": 4.0,
+          "false_alarm_rate": 0.01241830065359477,
+          "caught_in_time_rate": 0.9492537313432836
+        },
+        "efficiency": {
+          "sessions_without_object": 1530.0,
+          "false_alarms": 0.0,
+          "hazardous": 335.0,
+          "caught_in_time": 0.0,
+          "harmless": 135.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": NaN,
+          "false_alarm_rate": 0.0,
+          "caught_in_time_rate": 0.0
+        },
+        "power balance (meter)": {
+          "sessions_without_object": 1530.0,
+          "false_alarms": 25.0,
+          "hazardous": 335.0,
+          "caught_in_time": 21.0,
+          "harmless": 135.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": 8.0,
+          "false_alarm_rate": 0.016339869281045753,
+          "caught_in_time_rate": 0.0626865671641791
+        },
+        "power balance (current)": {
+          "sessions_without_object": 1530.0,
+          "false_alarms": 8.0,
+          "hazardous": 335.0,
+          "caught_in_time": 248.0,
+          "harmless": 135.0,
+          "harmless_caught": 7.0,
+          "median_delay_s": 3.0,
+          "false_alarm_rate": 0.00522875816993464,
+          "caught_in_time_rate": 0.7402985074626866
+        }
+      },
+      "ev-11kw": {
+        "gru": {
+          "sessions_without_object": 1510.0,
+          "false_alarms": 20.0,
+          "hazardous": 347.0,
+          "caught_in_time": 240.0,
+          "harmless": 143.0,
+          "harmless_caught": 40.0,
+          "median_delay_s": 33.5,
+          "false_alarm_rate": 0.013245033112582781,
+          "caught_in_time_rate": 0.69164265129683
+        },
+        "efficiency": {
+          "sessions_without_object": 1510.0,
+          "false_alarms": 14.0,
+          "hazardous": 347.0,
+          "caught_in_time": 0.0,
+          "harmless": 143.0,
+          "harmless_caught": 2.0,
+          "median_delay_s": 741.0,
+          "false_alarm_rate": 0.009271523178807948,
+          "caught_in_time_rate": 0.0
+        },
+        "power balance (meter)": {
+          "sessions_without_object": 1510.0,
+          "false_alarms": 26.0,
+          "hazardous": 347.0,
+          "caught_in_time": 0.0,
+          "harmless": 143.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": NaN,
+          "false_alarm_rate": 0.017218543046357615,
+          "caught_in_time_rate": 0.0
+        },
+        "power balance (current)": {
+          "sessions_without_object": 1510.0,
+          "false_alarms": 25.0,
+          "hazardous": 347.0,
+          "caught_in_time": 35.0,
+          "harmless": 143.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": 17.5,
+          "false_alarm_rate": 0.016556291390728478,
+          "caught_in_time_rate": 0.10086455331412104
+        }
+      }
+    },
+    "first_alarm_by_true_fault": [
+      [
+        2269,
+        35,
+        30,
+        37,
+        12
+      ],
+      [
+        181,
+        1206,
+        12,
+        22,
+        18
+      ],
+      [
+        2,
+        11,
+        711,
+        6,
+        7
+      ],
+      [
+        0,
+        4,
+        6,
+        672,
+        5
+      ],
+      [
+        0,
+        9,
+        9,
+        4,
+        732
+      ]
+    ]
+  },
+  "shifted": {
+    "pooled": {
+      "gru": {
+        "sessions_without_object": 4572,
+        "false_alarms": 509,
+        "hazardous": 1039,
+        "caught_in_time": 785,
+        "harmless": 389,
+        "harmless_caught": 275,
+        "caught_in_time_rate": 0.7555341674687199,
+        "caught_in_time_95ci": [
+          0.7284913245696629,
+          0.7806943465811618
+        ],
+        "false_alarm_rate": 0.11132983377077865,
+        "false_alarm_95ci": [
+          0.10253655765488218,
+          0.12077571783996888
+        ]
+      },
+      "efficiency": {
+        "sessions_without_object": 4572,
+        "false_alarms": 95,
+        "hazardous": 1039,
+        "caught_in_time": 84,
+        "harmless": 389,
+        "harmless_caught": 10,
+        "caught_in_time_rate": 0.08084696823869104,
+        "caught_in_time_95ci": [
+          0.06577391796448225,
+          0.09900815440393879
+        ],
+        "false_alarm_rate": 0.02077865266841645,
+        "false_alarm_95ci": [
+          0.017028401257775258,
+          0.02533355462811031
+        ]
+      },
+      "power balance (meter)": {
+        "sessions_without_object": 4572,
+        "false_alarms": 97,
+        "hazardous": 1039,
+        "caught_in_time": 300,
+        "harmless": 389,
+        "harmless_caught": 34,
+        "caught_in_time_rate": 0.28873917228103946,
+        "caught_in_time_95ci": [
+          0.2620012419078115,
+          0.31703357987145003
+        ],
+        "false_alarm_rate": 0.02121609798775153,
+        "false_alarm_95ci": [
+          0.017423365590248555,
+          0.025812746429013655
+        ]
+      },
+      "power balance (current)": {
+        "sessions_without_object": 4572,
+        "false_alarms": 485,
+        "hazardous": 1039,
+        "caught_in_time": 605,
+        "harmless": 389,
+        "harmless_caught": 188,
+        "caught_in_time_rate": 0.5822906641000962,
+        "caught_in_time_95ci": [
+          0.5520527363496516,
+          0.6119223102921395
+        ],
+        "false_alarm_rate": 0.10608048993875765,
+        "false_alarm_95ci": [
+          0.0974825538497115,
+          0.11533984804461983
+        ]
+      }
+    },
+    "per_charger": {
+      "pad-15w": {
+        "gru": {
+          "sessions_without_object": 1549.0,
+          "false_alarms": 198.0,
+          "hazardous": 271.0,
+          "caught_in_time": 244.0,
+          "harmless": 180.0,
+          "harmless_caught": 168.0,
+          "median_delay_s": 2.0,
+          "false_alarm_rate": 0.12782440284054228,
+          "caught_in_time_rate": 0.9003690036900369
+        },
+        "efficiency": {
+          "sessions_without_object": 1549.0,
+          "false_alarms": 58.0,
+          "hazardous": 271.0,
+          "caught_in_time": 84.0,
+          "harmless": 180.0,
+          "harmless_caught": 9.0,
+          "median_delay_s": 9.0,
+          "false_alarm_rate": 0.03744351194318916,
+          "caught_in_time_rate": 0.30996309963099633
+        },
+        "power balance (meter)": {
+          "sessions_without_object": 1549.0,
+          "false_alarms": 38.0,
+          "hazardous": 271.0,
+          "caught_in_time": 257.0,
+          "harmless": 180.0,
+          "harmless_caught": 34.0,
+          "median_delay_s": 3.0,
+          "false_alarm_rate": 0.024531956100710135,
+          "caught_in_time_rate": 0.948339483394834
+        },
+        "power balance (current)": {
+          "sessions_without_object": 1549.0,
+          "false_alarms": 163.0,
+          "hazardous": 271.0,
+          "caught_in_time": 252.0,
+          "harmless": 180.0,
+          "harmless_caught": 166.0,
+          "median_delay_s": 0.0,
+          "false_alarm_rate": 0.105229180116204,
+          "caught_in_time_rate": 0.9298892988929889
+        }
+      },
+      "appliance-2kw": {
+        "gru": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 202.0,
+          "hazardous": 374.0,
+          "caught_in_time": 308.0,
+          "harmless": 105.0,
+          "harmless_caught": 70.0,
+          "median_delay_s": 4.0,
+          "false_alarm_rate": 0.13280736357659434,
+          "caught_in_time_rate": 0.8235294117647058
+        },
+        "efficiency": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 0.0,
+          "hazardous": 374.0,
+          "caught_in_time": 0.0,
+          "harmless": 105.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": NaN,
+          "false_alarm_rate": 0.0,
+          "caught_in_time_rate": 0.0
+        },
+        "power balance (meter)": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 33.0,
+          "hazardous": 374.0,
+          "caught_in_time": 43.0,
+          "harmless": 105.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": 7.5,
+          "false_alarm_rate": 0.021696252465483234,
+          "caught_in_time_rate": 0.11497326203208556
+        },
+        "power balance (current)": {
+          "sessions_without_object": 1521.0,
+          "false_alarms": 154.0,
+          "hazardous": 374.0,
+          "caught_in_time": 274.0,
+          "harmless": 105.0,
+          "harmless_caught": 18.0,
+          "median_delay_s": 4.0,
+          "false_alarm_rate": 0.1012491781722551,
+          "caught_in_time_rate": 0.732620320855615
+        }
+      },
+      "ev-11kw": {
+        "gru": {
+          "sessions_without_object": 1502.0,
+          "false_alarms": 109.0,
+          "hazardous": 394.0,
+          "caught_in_time": 233.0,
+          "harmless": 104.0,
+          "harmless_caught": 37.0,
+          "median_delay_s": 28.0,
+          "false_alarm_rate": 0.07256990679094541,
+          "caught_in_time_rate": 0.5913705583756346
+        },
+        "efficiency": {
+          "sessions_without_object": 1502.0,
+          "false_alarms": 37.0,
+          "hazardous": 394.0,
+          "caught_in_time": 0.0,
+          "harmless": 104.0,
+          "harmless_caught": 1.0,
+          "median_delay_s": 695.0,
+          "false_alarm_rate": 0.02463382157123835,
+          "caught_in_time_rate": 0.0
+        },
+        "power balance (meter)": {
+          "sessions_without_object": 1502.0,
+          "false_alarms": 26.0,
+          "hazardous": 394.0,
+          "caught_in_time": 0.0,
+          "harmless": 104.0,
+          "harmless_caught": 0.0,
+          "median_delay_s": NaN,
+          "false_alarm_rate": 0.017310252996005325,
+          "caught_in_time_rate": 0.0
+        },
+        "power balance (current)": {
+          "sessions_without_object": 1502.0,
+          "false_alarms": 168.0,
+          "hazardous": 394.0,
+          "caught_in_time": 79.0,
+          "harmless": 104.0,
+          "harmless_caught": 4.0,
+          "median_delay_s": 12.5,
+          "false_alarm_rate": 0.1118508655126498,
+          "caught_in_time_rate": 0.20050761421319796
+        }
+      }
+    },
+    "first_alarm_by_true_fault": [
+      [
+        1428,
+        220,
+        172,
+        38,
+        552
+      ],
+      [
+        159,
+        966,
+        86,
+        13,
+        204
+      ],
+      [
+        7,
+        58,
+        533,
+        4,
+        99
+      ],
+      [
+        0,
+        49,
+        34,
+        563,
+        94
+      ],
+      [
+        0,
+        52,
+        32,
+        4,
+        633
+      ]
+    ]
+  },
+  "latency_p99_ms": 1.0394339979393414
+}
