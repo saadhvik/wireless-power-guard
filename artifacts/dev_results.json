@@ -1,0 +1,140 @@
+{
+  "pad-15w": {
+    "gru": {
+      "sessions_without_object": 1139.0,
+      "false_alarms": 11.0,
+      "hazardous": 194.0,
+      "caught_in_time": 194.0,
+      "harmless": 167.0,
+      "harmless_caught": 165.0,
+      "median_delay_s": 2.0,
+      "false_alarm_rate": 0.009657594381035996,
+      "caught_in_time_rate": 1.0
+    },
+    "efficiency": {
+      "sessions_without_object": 1139.0,
+      "false_alarms": 11.0,
+      "hazardous": 194.0,
+      "caught_in_time": 53.0,
+      "harmless": 167.0,
+      "harmless_caught": 7.0,
+      "median_delay_s": 97.0,
+      "false_alarm_rate": 0.009657594381035996,
+      "caught_in_time_rate": 0.27319587628865977
+    },
+    "power balance (meter)": {
+      "sessions_without_object": 1139.0,
+      "false_alarms": 11.0,
+      "hazardous": 194.0,
+      "caught_in_time": 190.0,
+      "harmless": 167.0,
+      "harmless_caught": 28.0,
+      "median_delay_s": 3.0,
+      "false_alarm_rate": 0.009657594381035996,
+      "caught_in_time_rate": 0.979381443298969
+    },
+    "power balance (current)": {
+      "sessions_without_object": 1139.0,
+      "false_alarms": 11.0,
+      "hazardous": 194.0,
+      "caught_in_time": 194.0,
+      "harmless": 167.0,
+      "harmless_caught": 165.0,
+      "median_delay_s": 1.0,
+      "false_alarm_rate": 0.009657594381035996,
+      "caught_in_time_rate": 1.0
+    }
+  },
+  "appliance-2kw": {
+    "gru": {
+      "sessions_without_object": 1155.0,
+      "false_alarms": 11.0,
+      "hazardous": 242.0,
+      "caught_in_time": 227.0,
+      "harmless": 103.0,
+      "harmless_caught": 83.0,
+      "median_delay_s": 5.0,
+      "false_alarm_rate": 0.009523809523809525,
+      "caught_in_time_rate": 0.9380165289256198
+    },
+    "efficiency": {
+      "sessions_without_object": 1155.0,
+      "false_alarms": 0.0,
+      "hazardous": 242.0,
+      "caught_in_time": 0.0,
+      "harmless": 103.0,
+      "harmless_caught": 0.0,
+      "median_delay_s": NaN,
+      "false_alarm_rate": 0.0,
+      "caught_in_time_rate": 0.0
+    },
+    "power balance (meter)": {
+      "sessions_without_object": 1155.0,
+      "false_alarms": 11.0,
+      "hazardous": 242.0,
+      "caught_in_time": 15.0,
+      "harmless": 103.0,
+      "harmless_caught": 0.0,
+      "median_delay_s": 9.0,
+      "false_alarm_rate": 0.009523809523809525,
+      "caught_in_time_rate": 0.06198347107438017
+    },
+    "power balance (current)": {
+      "sessions_without_object": 1155.0,
+      "false_alarms": 11.0,
+      "hazardous": 242.0,
+      "caught_in_time": 172.0,
+      "harmless": 103.0,
+      "harmless_caught": 4.0,
+      "median_delay_s": 4.0,
+      "false_alarm_rate": 0.009523809523809525,
+      "caught_in_time_rate": 0.7107438016528925
+    }
+  },
+  "ev-11kw": {
+    "gru": {
+      "sessions_without_object": 1143.0,
+      "false_alarms": 11.0,
+      "hazardous": 253.0,
+      "caught_in_time": 184.0,
+      "harmless": 104.0,
+      "harmless_caught": 38.0,
+      "median_delay_s": 26.5,
+      "false_alarm_rate": 0.009623797025371828,
+      "caught_in_time_rate": 0.7272727272727273
+    },
+    "efficiency": {
+      "sessions_without_object": 1143.0,
+      "false_alarms": 11.0,
+      "hazardous": 253.0,
+      "caught_in_time": 0.0,
+      "harmless": 104.0,
+      "harmless_caught": 0.0,
+      "median_delay_s": 789.0,
+      "false_alarm_rate": 0.009623797025371828,
+      "caught_in_time_rate": 0.0
+    },
+    "power balance (meter)": {
+      "sessions_without_object": 1143.0,
+      "false_alarms": 11.0,
+      "hazardous": 253.0,
+      "caught_in_time": 0.0,
+      "harmless": 104.0,
+      "harmless_caught": 0.0,
+      "median_delay_s": NaN,
+      "false_alarm_rate": 0.009623797025371828,
+      "caught_in_time_rate": 0.0
+    },
+    "power balance (current)": {
+      "sessions_without_object": 1143.0,
+      "false_alarms": 11.0,
+      "hazardous": 253.0,
+      "caught_in_time": 29.0,
+      "harmless": 104.0,
+      "harmless_caught": 1.0,
+      "median_delay_s": 16.0,
+      "false_alarm_rate": 0.009623797025371828,
+      "caught_in_time_rate": 0.11462450592885376
+    }
+  }
+}

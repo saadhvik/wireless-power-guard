@@ -1,0 +1,51 @@
+[project]
+name = "wpguard"
+version = "0.1.0"
+description = "Live fault detection for wireless chargers: physics simulator, PyTorch detector, FastAPI and React"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "aiosqlite>=0.20",
+    "fastapi>=0.115",
+    "numpy>=2.0",
+    "onnxruntime>=1.20",
+    "uvicorn[standard]>=0.30",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.27", "mypy>=1.11", "pytest>=8", "ruff>=0.6"]
+train = ["onnx>=1.16", "onnxscript>=0.1", "scikit-learn>=1.5", "torch>=2.4"]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wpguard"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "ASYNC"]
+
+[tool.mypy]
+files = ["src/wpguard"]
+strict = true
+ignore_missing_imports = true
+exclude = ['train\.py$', 'model\.py$']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

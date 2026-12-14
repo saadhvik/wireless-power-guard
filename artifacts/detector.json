@@ -1,0 +1,78 @@
+{
+  "features": [
+    "load",
+    "i1",
+    "v1",
+    "k_est",
+    "efficiency_gap",
+    "unexplained",
+    "unexplained_w",
+    "reactive",
+    "meter_check",
+    "t1_gap",
+    "t2_gap"
+  ],
+  "faults": [
+    "normal",
+    "foreign_object",
+    "detuning",
+    "cooling_fault",
+    "meter_fault"
+  ],
+  "hidden": 48,
+  "thresholds": {
+    "gru": {
+      "pad-15w": {
+        "foreign_object": 0.4179644227027894,
+        "detuning": 0.5549869775772096,
+        "cooling_fault": 0.5351197481155396,
+        "meter_fault": 0.5875993311405183
+      },
+      "appliance-2kw": {
+        "foreign_object": 0.4211131632328034,
+        "detuning": 0.629094159603119,
+        "cooling_fault": 0.7050982832908631,
+        "meter_fault": 0.8089221119880677
+      },
+      "ev-11kw": {
+        "foreign_object": 0.8909472227096559,
+        "detuning": 0.4523930609226227,
+        "cooling_fault": 0.7665549278259278,
+        "meter_fault": 0.6661083877086641
+      }
+    },
+    "efficiency": {
+      "pad-15w": {
+        "foreign_object": 0.27513502836227705
+      },
+      "appliance-2kw": {
+        "foreign_object": 0.40000000000000574
+      },
+      "ev-11kw": {
+        "foreign_object": 0.1699175536632524
+      }
+    },
+    "power balance (meter)": {
+      "pad-15w": {
+        "foreign_object": 0.045945326089859066
+      },
+      "appliance-2kw": {
+        "foreign_object": 0.046149350643157665
+      },
+      "ev-11kw": {
+        "foreign_object": 0.0457372293472286
+      }
+    },
+    "power balance (current)": {
+      "pad-15w": {
+        "foreign_object": 0.01091452645364668
+      },
+      "appliance-2kw": {
+        "foreign_object": 0.012089859227873536
+      },
+      "ev-11kw": {
+        "foreign_object": 0.010274207890585443
+      }
+    }
+  }
+}
